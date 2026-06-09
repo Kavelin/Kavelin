@@ -14,15 +14,13 @@
 
   "Node.js": "＼(^o^)／",
 
-  "Machine Learning": "＼(-.-)／",
+  "Machine Learning": "＼(^.-)／",
 
   "Big Data": "(^_^)v",
 
   "Audio Software": "φ(・∀・＊)",
 
-  "Systems Programming": "..φ(・∀・＊)",
-
-  "Neuromorphic Computing": ".....φ( * o *＊)",
+  "Systems Programming": "..φ(・∀・＊)"
 }
 
 ```
@@ -33,8 +31,3 @@ learn-tamil — An app for english speakers to learn Tamil interactively!
 
 dea — web based collaborative daw!
 
-✿ currently learning
-
-✨ web audio using wasm!!
-✨ neuromorphic computing!!!
-✨ microarchitectures!!!!
