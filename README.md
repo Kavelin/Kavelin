@@ -25,6 +25,8 @@
 
 ```
 
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Kavelin&layout=compact&theme=catppuccin_latte)](https://github.com/anuraghazra/github-readme-stats)
+
 ✿ projects
 
 learn-tamil — An app for english speakers to learn Tamil interactively!
